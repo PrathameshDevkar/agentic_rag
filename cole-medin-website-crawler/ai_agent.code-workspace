@@ -1,0 +1,21 @@
+{
+	"folders": [
+		{
+			"name": "ai_agent",
+			"path": "../.."
+		}
+	],
+	"settings": {
+		"editor.quickSuggestions": {
+			"other": false,
+			"comments": false,
+			"strings": false
+		},
+		"editor.suggestOnTriggerCharacters": false,
+		"editor.parameterHints.enabled": false,
+		"editor.inlineSuggest.enabled": false,
+		"editor.quickSuggestionsDelay": 0,
+		"python.analysis.autoImportCompletions": false,
+		"python.analysis.completeFunctionParens": false
+	}
+}

@@ -1,0 +1,4 @@
+.venv/
+.env
+cole-medin-website-crawler/crawl_rag_agent_1
+crawl_rag_agent_1/
